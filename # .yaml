@@ -1,0 +1,23 @@
+# ...existing code...
+params:
+  # ...existing code...
+  podcast:
+    author: "Your Name"
+    category: "News & Politics"
+    image: "/images/podcast-cover.jpg"
+    description: "Podcast description here"
+
+outputs:
+  home:
+    - HTML
+    - RSS
+
+mediaTypes:
+  application/rss:
+    suffixes:
+      - xml
+
+outputFormats:
+  RSS:
+    mediaType: application/rss
+    baseName: feed

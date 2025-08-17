@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <title>A la izquierda del PSOE</title>
+</head>
+
+<body>
+<nav>
+  <ul>
+  {% set navigation = config.extra.navigation.main %}
+  {% for item in navigation %}
+  <li>
+    <a href="{{ get_url(path=item.url) }}">{{ item.name }}</a>
+  </li>
+  {% endfor %}
+  </ul>
+</nav>
+
+  <section class="section">
+    <div class="container">
+      {% block content %} {% endblock content %}
+    </div>
+  </section>
+</body>
+
+</html>
